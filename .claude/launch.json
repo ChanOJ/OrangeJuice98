@@ -4,7 +4,7 @@
     {
       "name": "oj98-site",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "3422", "--directory", "site"],
+      "runtimeArgs": ["-m", "http.server", "3422", "--bind", "0.0.0.0", "--directory", "site"],
       "port": 3422
     }
   ]
