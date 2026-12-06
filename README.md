@@ -86,6 +86,13 @@ originals (with logins and logs) live **outside the repository**, in
 python3 scripts/statify.py && python3 scripts/verify_build.py
 ```
 
+Local preview (the `oj98-site` entry of `.claude/launch.json`; reachable from other devices on the
+network):
+
+```bash
+python3 -m http.server 3422 --bind 0.0.0.0 --directory site
+```
+
 ## Hardening at the edge (`infra/main.tf`)
 
 - Edge rule 1: any method other than GET, HEAD, OPTIONS is blocked at the edge, before the
