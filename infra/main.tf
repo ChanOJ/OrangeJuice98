@@ -48,7 +48,8 @@ resource "bunnynet_pullzone" "this" {
 
   block_no_referer = true
   cache_chunked    = true
-  log_anonymized   = true
+  # Full IPs so GoatCounter can tell visits apart (ChanOJ/Site-Analytics; bunny DPA accepted).
+  log_anonymized   = false
 
   # CDN cache: 30 days (purged by scripts/deploy.py on each deployment);
   # browsers: as told by the origin.
