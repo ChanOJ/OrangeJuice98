@@ -43,3 +43,6 @@ tmp/
 # The raw originals live outside the repo (../OrangeJuice98-private/site-raw); never copy them in.
 site-raw/
 build/
+
+# Claude Code reads AGENTS.md by itself: a CLAUDE.md would hide it.
+CLAUDE.md
