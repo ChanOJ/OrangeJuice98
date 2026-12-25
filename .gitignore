@@ -36,8 +36,8 @@ __pycache__/
 # Scratch
 tmp/
 
-# Claude Code: personal settings. .claude/launch.json is shared.
-.claude/settings.local.json
+# Harness files: never committed (setup and preview commands are in the README).
+.claude/
 
 
 # The raw originals live outside the repo (../OrangeJuice98-private/site-raw); never copy them in.
